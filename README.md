@@ -1,2 +1,1 @@
-# latihan-merge-conflict-301220020
-latihan penyelesaian merge conflict
+ini perubahan dari branch-b
